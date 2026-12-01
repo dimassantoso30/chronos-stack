@@ -1,2 +1,5 @@
 # chronos-stack
-Lightweight RabbitMQ utilities and helpers (chronos-stack)
+
+Lightweight `RabbitMQ` utilities maintained by @dimassantoso30.
+
+- Focus: Thinks in tables, ships in functions.
